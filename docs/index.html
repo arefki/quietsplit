@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuietSplit — private split bills on BNB Chain</title>
+<style>body{color:#eef;background:#0b1020;margin:0;font-family:system-ui}main{max-width:880px;margin:auto;padding:32px 20px}h1{font-size:44px}.card{background:#151b33;border:1px solid #2a3560;border-radius:16px;margin:16px 0;padding:20px}input,textarea,button{color:#eef;background:#0e1430;border:1px solid #334;border-radius:10px;width:100%;margin:6px 0;padding:12px}button{color:#111;cursor:pointer;background:#f0b90b;font-weight:700}.row{grid-template-columns:1fr 1fr;gap:12px;display:grid}code{word-break:break-all;color:#8be9c5}.muted{color:#aab}</style>  <script type="module" crossorigin src="/assets/index-TLDeL1SA.js"></script>
+</head>
+<body><main><h1>QuietSplit</h1><p>Split a bill, pay a creator, or run a small payroll — without publishing who paid whom, or how much, on BNB Chain. Built on AnomaPay shielded payments.</p>
+<div class="card"><h2>1. Your private Pay Address</h2><p class="muted">Generated locally in your browser with the real Anoma App SDK. Share this instead of your wallet address.</p><button id="gen">Create my Pay Address</button><p><code id="addr">Not created yet</code></p></div>
+<div class="card"><h2>2. Split a bill privately</h2><div class="row"><input id="total" type="number" value="120" min="0" step="0.01" aria-label="Total USDT"><input id="people" type="number" value="4" min="1" aria-label="People"></div>
+<textarea id="recipients" rows="4" placeholder="Paste each person's AnomaPay Pay Address, one per line"></textarea>
+<button id="plan">Build private payout plan</button><pre id="out"></pre></div>
+<div class="card"><h2>Why private?</h2><p>A normal BNB Chain transfer publishes sender, receiver and amount forever. AnomaPay deposits tokens into a shielded pool and moves encrypted resources, so a split bill stays between the people in it. QuietSplit is the friendly layer: familiar split-bill math, real Pay Address validation, honest status about what still needs Anoma backend access.</p><p class="muted" id="status">SDK status: loading…</p></div>
+</main></body></html>
